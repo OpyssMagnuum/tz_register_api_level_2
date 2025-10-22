@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+src/__pycache__
+src/api/__pycache__
+src/security/__pycache__
+src/core/__pycache__
+src/models/__pycache__
+src/repository/__pycache__
+src/schemas/__pycache__
+
+.idea/
+
